@@ -1,0 +1,2 @@
+Main-Class: psv.Main
+Class-Path: lib/mysql-connector-j.jar

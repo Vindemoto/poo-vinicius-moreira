@@ -1,0 +1,1 @@
+Copie para esta pasta o conector do MySQL (mysql-connector-j-X.X.X.jar) e renomeie para: mysql-connector-j.jar
